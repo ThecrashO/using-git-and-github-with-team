@@ -1,0 +1,11 @@
+# OS က အလိုလို ဆောက်တဲ့ ဖိုင်
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PowerPoint ဖွင့်ထားတုန်း ပေါ်လာတဲ့ lock ဖိုင်
+~$*.pptx
+
+# Editor setting
+.vscode/
+.idea/
