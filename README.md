@@ -4,13 +4,16 @@
 
 အတန်းပြီးသွားရင်လည်း ဒီ repo မှာ slide တွေ၊ command တွေနဲ့ လေ့ကျင့်ခန်းကို ပြန်ကြည့်လို့ ရပါတယ်။
 
+> 📖 **Slide ၂၅ ခုလုံးကို ပုံနဲ့ ရှင်းပြချက် တွဲပြီး browser မှာ တိုက်ရိုက် ဖတ်ရန် → [docs/slides](docs/slides/README.md)**
+
 ---
 
 ## 📦 ဒီ repo ထဲမှာ ဘာတွေ ပါလဲ
 
 | ဖိုင် | ဘာပါလဲ | ဘယ်အချိန် သုံးမလဲ |
 |---|---|---|
-| [slides/using-git-and-github-with-team.pptx](slides/using-git-and-github-with-team.pptx) | Slide ၂၅ ခု၊ slide တိုင်းမှာ ရှင်းလင်းချက် (speaker notes) ပါ | သင်ခန်းစာ အပြည့်အစုံ ပြန်ကြည့်ချင်ရင် |
+| [docs/slides/](docs/slides/README.md) | Slide တစ်ခုချင်းရဲ့ ပုံ၊ ရှင်းပြချက်၊ မှတ်ထားရမယ့် အချက်များ | PowerPoint မဖွင့်ဘဲ သင်ခန်းစာကို ဖတ်ချင်ရင် |
+| [slides/using-git-and-github-with-team.pptx](slides/using-git-and-github-with-team.pptx) | Slide ၂၅ ခု၊ slide တိုင်းမှာ ရှင်းလင်းချက် (speaker notes) ပါ | Slide ကို download လုပ်ပြီး ပြချင်ရင် |
 | [docs/cheat-sheet.md](docs/cheat-sheet.md) | Command တွေ၊ စည်းမျဉ်းတွေ၊ မှားရင် ပြင်နည်း | Command တစ်ခုခု မေ့သွားရင် |
 | [docs/practice-guide.md](docs/practice-guide.md) | လေ့ကျင့်ခန်းကို တစ်ဆင့်ချင်း လုပ်နည်း | Clone → branch → commit → PR ကို ကိုယ်တိုင် လုပ်ကြည့်ချင်ရင် |
 
@@ -49,7 +52,16 @@ using-git-and-github-with-team/
 │   └── using-git-and-github-with-team.pptx
 └── docs/
     ├── cheat-sheet.md
-    └── practice-guide.md
+    ├── practice-guide.md
+    └── slides/
+        ├── README.md                           ← slide စာရင်း
+        ├── part-1-git-basics.md                ← Slide 1–5
+        ├── part-2-merge-conflict.md            ← Slide 6–8
+        ├── part-3-branch-and-pull-request.md   ← Slide 9–15
+        ├── part-4-folders-readme-gitignore.md  ← Slide 16–19
+        ├── part-5-naming.md                    ← Slide 20–23
+        ├── summary-and-practice.md             ← Slide 24–25
+        └── images/                             ← slide ပုံများ
 ```
 
 > 💡 ဒီ repo ကိုယ်တိုင်က သင်ခန်းစာထဲက စည်းမျဉ်းတွေအတိုင်း ဖွဲ့ထားပါတယ်:
